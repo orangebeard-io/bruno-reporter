@@ -27,15 +27,15 @@
   },
   "homepage": "https://github.com/orangebeard-io/bruno-reporter#readme",
   "dependencies": {
-    "@js-joda/core": "^5.7.0",
-    "@orangebeard-io/javascript-client": "^2.0.8"
+    "@js-joda/core": "^6.3.2",
+    "@orangebeard-io/javascript-client": "^2.0.12"
   },
   "devDependencies": {
     "@orangebeard-io/jest-listener": "^2.0.3",
-    "@types/jest": "^29.5.12",
+    "@types/jest": "^30.0.0",
     "cross-env": "^10.1.0",
-    "jest": "^29.7.0",
-    "ts-jest": "^29.1.2",
-    "typescript": "^5.3.3"
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3"
   }
 }
