@@ -12,7 +12,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "test": "cross-env ORANGEBEARD_TESTSET=\"Bruno reporter unit test\" jest",
+    "test": "jest",
     "integration-test": "cross-env ORANGEBEARD_TESTSET=\"Bruno Integration Test Set\" ORANGEBEARD_DESCRIPTION=\"A run from Bruno CLI json\" node ./dist/cli.js -f results.json",
     "report": "node ./dist/cli.js"
   },
@@ -28,7 +28,7 @@
   "homepage": "https://github.com/orangebeard-io/bruno-reporter#readme",
   "dependencies": {
     "@js-joda/core": "^6.3.2",
-    "@orangebeard-io/javascript-client": "^2.0.12"
+    "@orangebeard-io/javascript-client": "^2.0.14"
   },
   "devDependencies": {
     "@orangebeard-io/jest-listener": "^2.0.3",
